@@ -1,0 +1,14 @@
+MEDICAL REPORT
+
+Patient ID: TEST-001
+Patient Name: Fictional Patient
+
+Examination:
+The patient underwent a routine medical examination.
+
+Results:
+Blood pressure: 120/80 mmHg
+Heart rate: 75 bpm
+Temperature: 36.8 C
+
+Doctor: Dr. Alice
